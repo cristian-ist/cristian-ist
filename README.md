@@ -45,7 +45,7 @@ I also build and migrate industrial software for the oil &amp; gas inspection se
 
 ### Open source
 
-I contribute to projects I use, including [Coolify](https://github.com/coollabsio/coolify), [Axios](https://github.com/axios/axios) and [CitizenFX / FiveM](https://github.com/citizenfx/fivem).
+I contribute to projects I use, including [VoteMonitor](https://github.com/commitglobal/votemonitor), [OVH Managet](https://github.com/ovh/manager), [Coolify](https://github.com/coollabsio/coolify), [Axios](https://github.com/axios/axios) and [CitizenFX / FiveM](https://github.com/citizenfx/fivem).
 Older client and open-source work lives at [DevotomSolution](https://github.com/DevotomSolution).
 
 ### Stats
